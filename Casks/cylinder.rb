@@ -1,8 +1,8 @@
 cask "cylinder" do
-  version "0.1.0"
-  sha256 "0e51dfe8af7aeebe3b4894810fc70c7c10ca41c821e11e9890012be65ada91f0"
+  version "0.1.1"
+  sha256 "7387f371abbbcd01f9c36b939a5543d6503f4a709a350b79d822be6de82c121f"
 
-  url "https://github.com/tolgaerdonmez/cylinder/releases/download/v#{version}/Cylinder-#{version}-macos-universal.zip"
+  url "https://github.com/tolgaerdonmez/cylinder/releases/download/v#{version}/Cylinder-#{version}-macos-universal.dmg"
   name "Cylinder"
   desc "Review agent access requests from the menu bar"
   homepage "https://github.com/tolgaerdonmez/cylinder"
